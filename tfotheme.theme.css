@@ -27,7 +27,7 @@
   --background-mobile-primary: var(--tf-carbon);
   --background-mobile-secondary: var(--tf-obsidian);
   --background-modifier-hover: rgba(177, 15, 46, 0.12);
-  --background-modifier-selected: rgba(177, 15, 46, 0.20);
+  --background-modifier-selected: rgba(177, 15, 46, 0.2);
   --background-modifier-active: rgba(177, 15, 46, 0.28);
   --background-modifier-accent: rgba(245, 243, 244, 0.08);
   --channeltextarea-background: #17171a;
@@ -182,7 +182,11 @@ body,
 }
 
 .children__9293f::after {
-  background: linear-gradient(90deg, transparent, var(--background-secondary)) !important;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--background-secondary)
+  ) !important;
 }
 
 /* Messages */
