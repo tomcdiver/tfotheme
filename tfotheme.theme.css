@@ -1,455 +1,165 @@
 /**
  * @name Th3Fall3n0rder
  * @author tomcdiver
- * @description Black, white, and crimson Discord theme inspired by Th3Fall3n0rder.
- * @version 1.0.0
+ * @description Minimal black, white, and crimson theme inspired by Th3Fall3n0rder.
+ * @version 1.1.0
  * @source https://github.com/tomcdiver/tfotheme
  * @website https://github.com/tomcdiver/tfotheme
  */
 
-:root {
-  --tf-obsidian: #09090a;
-  --tf-carbon: #111113;
-  --tf-graphite: #18181b;
-  --tf-white: #f5f3f4;
-  --tf-white-muted: #d2ced1;
-  --tf-crimson: #b10f2e;
-  --tf-crimson-bright: #dc1741;
-  --tf-crimson-dark: #7a0920;
+:root,
+.theme-dark,
+.theme-darker,
+.theme-midnight,
+.theme-light {
+  color-scheme: dark;
 
-  --background-primary: var(--tf-carbon);
-  --background-secondary: var(--tf-obsidian);
-  --background-secondary-alt: #0d0d0f;
-  --background-tertiary: #050506;
-  --background-accent: var(--tf-crimson);
-  --background-floating: #0c0c0e;
-  --background-nested-floating: #101012;
-  --background-mobile-primary: var(--tf-carbon);
-  --background-mobile-secondary: var(--tf-obsidian);
-  --background-modifier-hover: rgba(177, 15, 46, 0.12);
-  --background-modifier-selected: rgba(177, 15, 46, 0.2);
-  --background-modifier-active: rgba(177, 15, 46, 0.28);
-  --background-modifier-accent: rgba(245, 243, 244, 0.08);
-  --channeltextarea-background: #17171a;
-  --modal-background: #101012;
-  --modal-footer-background: #0d0d0f;
-  --card-primary-bg: #151517;
-  --input-background: #17171a;
-  --deprecated-card-bg: #151517;
+  --tf-bg: #0b0b0d;
+  --tf-surface: #121214;
+  --tf-raised: #19191c;
+  --tf-border: #29292d;
+  --tf-white: #f4f2f3;
+  --tf-muted: #a4a0a2;
+  --tf-crimson: #c31335;
+  --tf-crimson-hover: #e11d43;
+  --tf-crimson-wash: rgba(195, 19, 53, 0.16);
 
-  --header-primary: var(--tf-white);
-  --header-secondary: var(--tf-white-muted);
-  --text-normal: #ebe8ea;
-  --text-muted: #9a9699;
-  --text-link: #ef6a82;
-  --text-link-low-saturation: #dc1741;
-  --text-positive: #ececec;
-  --channels-default: #aaa6a8;
-  --interactive-normal: #c7c2c5;
-  --interactive-hover: var(--tf-white);
-  --interactive-active: var(--tf-white);
-  --interactive-muted: #666267;
+  --background-primary: var(--tf-bg) !important;
+  --background-secondary: #0e0e10 !important;
+  --background-secondary-alt: var(--tf-surface) !important;
+  --background-tertiary: #080809 !important;
+  --background-accent: var(--tf-crimson) !important;
+  --background-floating: var(--tf-surface) !important;
+  --background-nested-floating: var(--tf-bg) !important;
+  --background-modifier-hover: rgba(255, 255, 255, 0.055) !important;
+  --background-modifier-active: rgba(255, 255, 255, 0.09) !important;
+  --background-modifier-selected: var(--tf-crimson-wash) !important;
+  --background-modifier-accent: var(--tf-border) !important;
+  --channeltextarea-background: var(--tf-surface) !important;
+  --input-background: var(--tf-surface) !important;
+  --modal-background: var(--tf-surface) !important;
+  --modal-footer-background: #0e0e10 !important;
+  --card-primary-bg: var(--tf-surface) !important;
+  --deprecated-card-bg: var(--tf-surface) !important;
 
-  --scrollbar-thin-thumb: var(--tf-crimson-dark);
-  --scrollbar-thin-track: transparent;
-  --scrollbar-auto-thumb: var(--tf-crimson-dark);
-  --scrollbar-auto-track: #09090a;
+  --header-primary: var(--tf-white) !important;
+  --header-secondary: var(--tf-muted) !important;
+  --text-normal: #e9e6e7 !important;
+  --text-muted: var(--tf-muted) !important;
+  --text-link: #f1788e !important;
+  --channels-default: #a9a5a7 !important;
+  --interactive-normal: #c7c2c4 !important;
+  --interactive-hover: var(--tf-white) !important;
+  --interactive-active: var(--tf-white) !important;
+  --interactive-muted: #666266 !important;
 
-  --brand-experiment: var(--tf-crimson);
-  --brand-experiment-560: var(--tf-crimson-bright);
-  --brand-experiment-600: var(--tf-crimson-dark);
-  --brand-500: var(--tf-crimson);
-  --button-danger-background: var(--tf-crimson);
-  --button-danger-background-hover: var(--tf-crimson-bright);
-  --button-danger-background-active: var(--tf-crimson-dark);
-  --button-secondary-background: #242428;
-  --button-secondary-background-hover: #303035;
-  --button-secondary-background-active: #1a1a1d;
-  --button-filled-brand-background: var(--tf-crimson);
-  --button-filled-brand-background-hover: var(--tf-crimson-bright);
-  --button-filled-brand-background-active: var(--tf-crimson-dark);
+  --brand-experiment: var(--tf-crimson) !important;
+  --brand-experiment-560: var(--tf-crimson-hover) !important;
+  --brand-experiment-600: #850d26 !important;
+  --brand-500: var(--tf-crimson) !important;
+  --button-filled-brand-background: var(--tf-crimson) !important;
+  --button-filled-brand-background-hover: var(--tf-crimson-hover) !important;
+  --button-danger-background: var(--tf-crimson) !important;
+  --button-danger-background-hover: var(--tf-crimson-hover) !important;
+  --mention-background: var(--tf-crimson-wash) !important;
+  --mention-foreground: #ffb6c3 !important;
 
-  --red-400: var(--tf-crimson-bright);
-  --status-danger: var(--tf-crimson-bright);
-  --mention-background: rgba(177, 15, 46, 0.24);
-  --mention-foreground: #ffb1bf;
-  --info-warning-background: rgba(177, 15, 46, 0.12);
-  --info-warning-foreground: var(--tf-crimson-bright);
+  --scrollbar-thin-thumb: #4a1723 !important;
+  --scrollbar-thin-track: transparent !important;
+  --scrollbar-auto-thumb: #4a1723 !important;
+  --scrollbar-auto-track: #0b0b0d !important;
 }
 
-/* Foundation */
-body,
+/* Keep the palette effective even when Discord sets colors on nested surfaces. */
 #app-mount,
-.app_a01fb1,
-.app_de4237 {
-  background: var(--tf-obsidian);
+body,
+.appMount__51fd7,
+[class*="appMount_"],
+[class*="app_"] {
+  background: var(--tf-bg);
   color: var(--text-normal);
 }
 
-.bg__960e4,
-.appAsidePanelWrapper_a6d69a {
-  background: var(--tf-obsidian);
+/* Clear separation between the server rail, channel list, and conversation. */
+[class*="guilds_"],
+[class*="guilds-"] {
+  background: #070708 !important;
+  border-right: 1px solid var(--tf-border);
 }
 
-/* Left navigation */
-.sidebar_a4d4d9,
-.sidebar_c48ade,
-.privateChannels_f0963d,
-.scroller_c47fa9,
-.panels_c48ade,
-.container_e7a9e7 {
-  background: var(--background-secondary);
+[class*="sidebar_"],
+[class*="sidebar-"] {
+  background: #0e0e10 !important;
 }
 
-.container__4bde3,
-.container_ee69e0,
-.guilds_c48ade,
-.wrapper_fea3c9 {
-  background: var(--background-tertiary);
+[class*="chat_"],
+[class*="chat-"],
+[class*="chatContent_"] {
+  background: var(--tf-bg) !important;
 }
 
-.selected_f5fcbc,
-.selected_f6f816,
-.channel_c91bad.container_e1da79 {
-  background: var(--background-modifier-selected);
-  border-left: 2px solid var(--tf-crimson);
+[class*="title_"],
+[class*="title-"] {
+  border-bottom: 1px solid var(--tf-border);
 }
 
-.modeSelected__9c209,
-.channel__972a0.selected__2ea32,
-.interactive__972a0.interactiveSelected__972a0 {
-  background: var(--background-modifier-selected) !important;
+/* Restrained crimson markers make selection and unread state easy to spot. */
+[class*="modeSelected"] [class*="name"],
+[class*="selected_"][class*="channel"],
+[class*="interactiveSelected"] {
+  background: var(--tf-crimson-wash) !important;
   box-shadow: inset 2px 0 0 var(--tf-crimson);
 }
 
-.modeUnreadImportant__9c209 {
-  box-shadow: inset 2px 0 0 var(--tf-crimson-bright);
+[class*="unread"],
+[class*="numberBadge"],
+[class*="textBadge"] {
+  --status-danger: var(--tf-crimson-hover);
 }
 
-.unread__9c209 {
-  background: var(--tf-crimson-bright);
-}
-
-.numberBadge__2b1f5,
-.textBadge__2b1f5,
-.badge_c7c2c9 {
-  background: var(--tf-crimson) !important;
-  color: white !important;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-}
-
-/* Server rail */
-.guildSeparator_d0c0d9 {
-  background: var(--tf-crimson-dark);
-  opacity: 0.7;
-}
-
-.folder__62b3f,
-.expandedFolderBackground__48112 {
-  background: var(--tf-carbon);
-}
-
-.circleIconButton__5bc7e {
-  color: var(--tf-white-muted);
-  background: var(--tf-carbon);
-}
-
-.circleIconButton__5bc7e.selected__5bc7e {
-  color: white;
-  background: var(--tf-crimson);
-  border-radius: 18px;
-}
-
-/* Top bar and chat */
-.chat_f75fb0,
-.chatContent_f75fb0,
-.content_f75fb0,
-.container__133bf,
-.noChannel_f75fb0 {
-  background: var(--background-primary);
-}
-
-.themed__9293f,
-.container__9293f,
-.titleWrapper__9293f,
-.searchBar__97492 {
-  background: var(--background-secondary) !important;
-  border-bottom: 1px solid rgba(177, 15, 46, 0.28);
-}
-
-.backdrop__1a911 {
-  background: rgba(4, 4, 5, 0.82) !important;
-}
-
-.children__9293f::after {
+[class*="mentioned"] {
   background: linear-gradient(
     90deg,
-    transparent,
-    var(--background-secondary)
+    var(--tf-crimson-wash),
+    transparent
   ) !important;
-}
-
-/* Messages */
-.message__5126c,
-.messageListItem__5126c {
-  border-radius: 4px;
-}
-
-.message__5126c.mentioned__5126c,
-.mentioned__5126c {
-  background: linear-gradient(
-    90deg,
-    rgba(177, 15, 46, 0.16),
-    rgba(177, 15, 46, 0.04)
-  ) !important;
-  border-left: 2px solid var(--tf-crimson);
-}
-
-.mentioned__5126c::before {
-  background: var(--tf-crimson) !important;
-}
-
-.blockquoteDivider__75297 {
-  background: var(--tf-crimson) !important;
-}
-
-.replying__5126c {
-  background: rgba(177, 15, 46, 0.12) !important;
-}
-
-.messageContent_c19a55 {
-  color: var(--text-normal);
-}
-
-.timestamp_c19a55,
-.timestampInline_c19a55 {
-  color: var(--text-muted);
-}
-
-.username_c19a55,
-.name__20aee {
-  color: var(--tf-white);
-}
-
-.embedFull__623de {
-  border-left: 4px solid var(--tf-crimson);
-  background: #151517;
-}
-
-.reaction_f88977,
-.reaction_f88977.reactionMe_f88977 {
-  background: rgba(177, 15, 46, 0.12);
-  border-color: rgba(177, 15, 46, 0.55);
-}
-
-.reaction_f88977.reactionMe_f88977 {
-  background: rgba(177, 15, 46, 0.25);
-  border-color: var(--tf-crimson-bright);
-}
-
-/* Composer */
-.channelTextArea_f75fb0,
-.channelTextArea__74017,
-.scrollableContainer__74017,
-.channelAttachmentArea_b77158 {
-  background: var(--channeltextarea-background) !important;
-  border: 1px solid rgba(245, 243, 244, 0.05);
-}
-
-.channelTextArea_f75fb0:focus-within,
-.channelTextArea__74017:focus-within {
-  border-color: rgba(177, 15, 46, 0.65);
-  box-shadow: 0 0 0 1px rgba(177, 15, 46, 0.18);
-}
-
-.placeholder__1b31f {
-  color: #777277;
-}
-
-/* Members and lists */
-.container_c8ffbb,
-.members_c8ffbb,
-.member_a31c43,
-.memberInner_a31c43 {
-  background: var(--background-secondary);
-}
-
-.selected_d808b0,
-.member__5d473.selected__5d473 {
-  background: var(--background-modifier-selected);
   box-shadow: inset 2px 0 0 var(--tf-crimson);
 }
 
-.role_deddac,
-.rolePillBorder__9a337 {
-  border-color: rgba(177, 15, 46, 0.55);
+/* Subtle borders, crisp controls, and a quiet composer. */
+[class*="channelTextArea"],
+[class*="scrollableContainer"],
+[class*="searchBar"],
+[class*="input_"] {
+  border-color: var(--tf-border) !important;
 }
 
-/* Popouts and modals */
-.menu_c1e9c4,
-.contextMenuNub__349d2,
-.contentWrapper__08434,
-.drawerSizingWrapper__08434,
-.container__55cfc,
-.root__49fc1,
-.modal__9d931,
-.browser_d98031,
-.popout__3b0a2,
-.autocomplete__6b0e0 {
-  background: var(--modal-background) !important;
-  border: 1px solid rgba(245, 243, 244, 0.08);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+[class*="channelTextArea"]:focus-within,
+[class*="searchBar"]:focus-within {
+  border-color: var(--tf-crimson) !important;
 }
 
-.item_c1e9c4.focused_c1e9c4,
-.item_c1e9c4:hover {
-  background: var(--background-modifier-hover) !important;
-  color: var(--tf-white) !important;
+button[class*="lookFilled"][class*="colorBrand"],
+button[class*="lookFilled"][class*="colorPrimary"],
+[class*="container"][class*="checked"] {
+  background-color: var(--tf-crimson) !important;
 }
 
-.item_c1e9c4.danger_c1e9c4 {
-  color: var(--tf-crimson-bright) !important;
+button[class*="lookFilled"][class*="colorBrand"]:hover,
+button[class*="lookFilled"][class*="colorPrimary"]:hover {
+  background-color: var(--tf-crimson-hover) !important;
 }
 
-.footer__49fc1,
-.footer__9d931 {
-  background: var(--modal-footer-background);
-}
-
-/* Buttons, tabs, and switches */
-.lookFilled__201d5.colorBrand__201d5,
-.lookFilled__201d5.colorPrimary__201d5,
-.lookFilled__201d5.colorRed__201d5 {
-  background: var(--tf-crimson);
-}
-
-.lookFilled__201d5.colorBrand__201d5:hover,
-.lookFilled__201d5.colorPrimary__201d5:hover,
-.lookFilled__201d5.colorRed__201d5:hover {
-  background: var(--tf-crimson-bright);
-}
-
-.lookOutlined__201d5.colorRed__201d5 {
-  border-color: var(--tf-crimson);
-  color: var(--tf-crimson-bright);
-}
-
-.tabBarItem__57dc3.selected__57dc3,
-.tab__757d6.selected__757d6 {
+[class*="selected"][class*="tabBar"],
+[class*="tabBar"] [class*="selected"] {
   border-bottom-color: var(--tf-crimson) !important;
-  color: var(--tf-white) !important;
 }
 
-.container__2ad63.checked__2ad63,
-.container__87bf1.checked__87bf1,
-.control__49e24.checked__49e24 {
-  background: var(--tf-crimson) !important;
-}
-
-/* Inputs and search */
-.searchBar__97492,
-.searchBarComponent__8e580,
-.container__4e0bd,
-.queryContainer__55cfc {
-  background: #17171a !important;
-  border: 1px solid rgba(245, 243, 244, 0.06);
-}
-
-.searchBar__97492:focus-within,
-.container__4e0bd:focus-within {
-  border-color: var(--tf-crimson);
-}
-
-.focused_e1d5c5,
-.option_e1d5c5[aria-selected="true"] {
-  background: var(--background-modifier-selected) !important;
-  border-left: 2px solid var(--tf-crimson);
-}
-
-/* Settings */
-.contentRegion__23e6b,
-.contentRegionScroller__23e6b,
-.standardSidebarView__23e6b,
-.sidebarRegionScroller__23e6b {
-  background: var(--background-primary);
-}
-
-.sidebarRegion__23e6b,
-.sidebarRegionScroller__23e6b {
-  background: var(--background-secondary);
-}
-
-.selectedBackground_e681d1,
-.item_b3f026.selected_b3f026,
-.side_b3f026 .themed_b3f026.selected_b3f026 {
-  background: var(--background-modifier-selected) !important;
-  box-shadow: inset 2px 0 0 var(--tf-crimson);
-  color: var(--tf-white) !important;
-}
-
-.card_a298b8,
-.cardPrimary_a298b8,
-.cardPrimaryEditable_a298b8,
-.container_e88e8f {
-  background: #151517;
-  border-color: rgba(245, 243, 244, 0.07);
-}
-
-/* Voice and call */
-.callContainer_cb9592,
-.wrapper_cb9592,
-.video_b3ca66 {
-  background: #050506;
-}
-
-.colorable_e68fa6.primaryDark_e68fa6,
-.button_f7ecac.button_f7ecac {
-  background: #1b1b1e;
-  color: var(--tf-white);
-}
-
-.colorable_e68fa6.red_e68fa6 {
-  background: var(--tf-crimson);
-}
-
-/* Links, code, spoilers, and accents */
 a,
-.anchor_c8ddc0,
-.contentLink_c19a55 {
-  color: var(--text-link);
+[class*="anchor"] {
+  color: #f1788e;
 }
 
-.markup__75297 code,
-.codeContainer__75297,
-.textContainer__4d95d,
-.languageSelector__4d95d {
-  background: #0a0a0b;
-  border: 1px solid rgba(245, 243, 244, 0.06);
-}
-
-.spoilerText__75297.hidden__75297,
-.spoilerText_d3f6de.hidden_d3f6de {
-  background: #2a2023;
-}
-
-.newMessagesBar__0f481,
-.newMessagesBar_cf58b5 {
-  background: var(--tf-crimson);
-  box-shadow: 0 4px 16px rgba(177, 15, 46, 0.35);
-}
-
-.barBase_cf58b5 {
-  background: var(--tf-crimson);
-  color: white;
-}
-
-.jumpToPresentBar__0f481,
-.hasMore_f029b9 {
-  background: #1a1719;
-  border: 1px solid rgba(177, 15, 46, 0.35);
-}
-
-/* Scrollbars */
 * {
-  scrollbar-color: var(--scrollbar-thin-thumb) var(--scrollbar-thin-track);
+  scrollbar-color: #4a1723 transparent;
 }
